@@ -1,0 +1,8 @@
+*.vcd
+*.vvp
+*.fst
+*.log
+*.swp
+*.asv
+.DS_Store
+mac8_sim
