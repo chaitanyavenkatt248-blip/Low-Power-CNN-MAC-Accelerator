@@ -27,9 +27,13 @@ These are **reported project results**, not measurements reproduced by the repos
 
 ## Contents
 
-- MATLAB appendix source is available in the companion starter ZIP, but is **not yet uploaded** to this repository. It needs review against the original source and execution.
+- [`matlab/cnn_precision_study_from_appendix.m`](matlab/cnn_precision_study_from_appendix.m) — extracted MATLAB listing; execution not verified.
 - `rtl/mac8.v` — signed 8-bit multiplier and 32-bit accumulator reference RTL.
 - `testbench/tb_mac8.v` — adapted self-checking functional testbench.
+
+- [`rtl/mac4.v`](rtl/mac4.v) — newly written INT4 reference implementation, not the original RTL.
+- [Architecture diagrams](docs/architecture.md)
+- [Reported simulation and synthesis results](results/reported_results.md)
 
 **Not included:** original INT4 RTL, original synthesis scripts, original netlists, GDS, waveforms, power reports and original verification artifacts. Do not infer that missing files are available.
 
