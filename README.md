@@ -27,7 +27,7 @@ These are **reported project results**, not measurements reproduced by the repos
 
 ## Contents
 
-- `matlab/cnn_precision_study_from_appendix.m` — extracted MATLAB appendix listing; requires review against original source and execution.
+- MATLAB appendix source is available in the companion starter ZIP, but is **not yet uploaded** to this repository. It needs review against the original source and execution.
 - `rtl/mac8.v` — signed 8-bit multiplier and 32-bit accumulator reference RTL.
 - `testbench/tb_mac8.v` — adapted self-checking functional testbench.
 
